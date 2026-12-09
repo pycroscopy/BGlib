@@ -24,7 +24,7 @@ requirements = [
     "ipywidgets>=5.2.2",
     "ipython>=6.0",
     "numpy_groupies>=0.9.22",  # New build of 0.9.8.4 appears to cause build problems
-    "sidpy>=0.12.1",
+    "sidpy>=0.12.9",  # SidpyFitterRefactor with bounds
     "pyUSID>=0.0.11",
     "xlrd>=1.0.0",
 ]
@@ -80,6 +80,7 @@ setup(
     entry_points={
         "console_scripts": [
             "bglib-mcp=bglib_mcp_server:main",
+            "bglib-beps-mcp=BGlib.be.mcp_server_beps:main",
         ],
     },
 )
